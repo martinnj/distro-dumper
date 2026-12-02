@@ -22,7 +22,7 @@ requests==2.34.2
     #   requests-toolbelt
 requests-toolbelt==1.0.0
     # via cloudscraper
-soupsieve==3.0.4
+soupsieve==4.1.4
     # via beautifulsoup4
 typing-extensions==4.16.0
     # via beautifulsoup4
