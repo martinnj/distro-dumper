@@ -83,7 +83,7 @@ typing-extensions==4.16.0
     # via
     #   -c requirements.txt
     #   tox
-virtualenv==21.14.13
+virtualenv==21.15.14
     # via tox
 wheel==0.48.0
     # via pip-tools
