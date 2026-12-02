@@ -55,7 +55,7 @@ pygments==2.21.0
     # via pytest
 pylint==4.1.3
     # via -r requirements-dev.in
-pyproject-api==1.12.0
+pyproject-api==1.12.6
     # via tox
 pyproject-hooks==1.3.3
     # via
