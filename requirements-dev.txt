@@ -41,7 +41,7 @@ pip==26.3
     # via pip-tools
 pip-tools==7.7.0
     # via -r requirements-dev.in
-platformdirs==4.13.5
+platformdirs==4.14.9
     # via
     #   pylint
     #   tox
