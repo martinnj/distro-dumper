@@ -4,7 +4,7 @@ astroid==4.3.4
     # via pylint
 build==1.6.1
     # via pip-tools
-cachetools==7.2.5
+cachetools==8.0.5
     # via tox
 click==8.5.1
     # via pip-tools
