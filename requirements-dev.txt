@@ -29,7 +29,7 @@ mccabe==0.7.0
     # via pylint
 mypy-extensions==1.1.0
     # via isort
-packaging==26.3
+packaging==26.4
     # via
     #   build
     #   pyproject-api
